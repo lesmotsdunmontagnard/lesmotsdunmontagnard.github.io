@@ -966,7 +966,15 @@
       "entryId": "facebook-page-1314805048387857-122124041103505627",
       "kind": "poem",
       "facebookPublishedAt": "2026-11-29T00:24:27+0000"
+    },
+    "1314805048387857_122124207441505627": {
+      "hash": "4b09fabb3c028f0982543be374a6828818447221afe1b1bc479ef7c6d94e3893",
+      "status": "imported",
+      "source": "https://www.facebook.com/122095870971505627/posts/122124207441505627",
+      "entryId": "facebook-page-1314805048387857-122124207441505627",
+      "kind": "poem",
+      "facebookPublishedAt": "2026-11-29T14:52:41+0000"
     }
   },
-  "lastSuccessfulCheck": "2026-11-29T10:38:03.212Z"
+  "lastSuccessfulCheck": "2026-11-29T19:23:14.448Z"
 }
