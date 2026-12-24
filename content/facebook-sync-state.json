@@ -1166,7 +1166,23 @@
       "entryId": "facebook-page-1314805048387857-122130099255505627",
       "kind": "poem",
       "facebookPublishedAt": "2026-12-23T09:53:37+0000"
+    },
+    "1314805048387857_122130256785505627": {
+      "hash": "df0364829aa7e5aae173883b52224b3db752b014da6920002a80002bed6fb53f",
+      "status": "imported",
+      "source": "https://www.facebook.com/122095870971505627/posts/122130256785505627",
+      "entryId": "facebook-page-1314805048387857-122130256785505627",
+      "kind": "poem",
+      "facebookPublishedAt": "2026-12-24T04:21:24+0000"
+    },
+    "1314805048387857_122130296661505627": {
+      "hash": "e1b023f573c5f5b288f8bba60259edf5287e7bd4a66614219d4abec574b93c37",
+      "status": "imported",
+      "source": "https://www.facebook.com/122095870971505627/posts/122130296661505627",
+      "entryId": "facebook-page-1314805048387857-122130296661505627",
+      "kind": "poem",
+      "facebookPublishedAt": "2026-12-24T09:44:58+0000"
     }
   },
-  "lastSuccessfulCheck": "2026-12-24T03:25:07.303Z"
+  "lastSuccessfulCheck": "2026-12-24T11:39:06.468Z"
 }
